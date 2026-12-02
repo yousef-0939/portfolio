@@ -8,3 +8,17 @@ body{font-family:system-ui,sans-serif;color:#24354a}h1,h2,h3,h4{font-family:syst
 
 /* Place portrait before the copy at every viewport size. */
 .hero .hero-portrait{order:-1}
+
+/* Mobile layout: override the template's absolute hero image positioning. */
+@media (max-width: 991.98px) {
+  .hero { min-height: auto; padding: 85px 12px 48px; }
+  .hero .hero-layout { display: flex; flex-direction: column; align-items: stretch !important; }
+  .hero .hero-portrait { position: relative; width: 100%; order: -1; justify-content: flex-start; }
+  .hero .profile-photo { position: static; inset: auto; z-index: auto; width: 150px; height: auto; max-width: 100%; margin: 0; }
+  .hero .hero-copy { width: 100%; }
+  .hero h1 { font-size: clamp(2.2rem, 9vw, 4rem); }
+  .hero .headline { font-size: clamp(1rem, 4vw, 1.5rem); }
+  .hero .intro { font-size: 1.15rem; }
+  .hero .lead { font-size: 1rem; }
+  .hero .btn { max-width: 100%; white-space: normal; }
+}
